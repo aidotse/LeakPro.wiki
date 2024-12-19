@@ -5,7 +5,7 @@
 ---
 
 ## **1. Introduction**  
-- [Background](#background)  
+- [Background](introduction#background)  
 - [Vision](#vision)  
 - [Partners](#partners)  
 
