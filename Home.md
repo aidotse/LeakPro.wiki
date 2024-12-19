@@ -21,8 +21,8 @@
 
 ### **3.1 [Membership Inference Attack](#membership-inference-attacks)**  
 - **Attack Types:**  
-  - [Label-Only Attacks](#label-only-mia)  
-  - [Logit-Based Attacks](#logit-based-mia)  
+  - [Label-Only Attacks](membership-inference-attacks#label-only-mia)  
+  - [Logit-Based Attacks](membership-inference-attacks#logit-based-mia)  
 
 - **Supported Data Modalities:**  
   - [Image Data](#image-mia)  
