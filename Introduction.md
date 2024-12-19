@@ -10,8 +10,7 @@ Key motivations include:
 ---
 
 ## Vision
-
-![vision](https://github.com/user-attachments/assets/22eddd6c-7a80-42f3-98c8-033594d777da)
+![vision](https://github.com/user-attachments/assets/ca5f28c2-7305-48f8-b347-107e389c2b4a)
 
 LeakPro envisions a world where developers can proactively test their machine learning models against privacy risks before deploying them in real-world applications. By providing an open-source platform, LeakPro seeks to:
 
