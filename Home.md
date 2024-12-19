@@ -1,72 +1,105 @@
 <img width="244" alt="leakpro_logo" src="https://github.com/user-attachments/assets/c545c86c-366f-4eb9-b8a9-346ae803c79b" />
 
-
-# Welcome to the LeakPro Wiki!
-
----
-
-## Contents
-
-### **Introduction**
-- [Background](#background): Why LeakPro was created
-- [Vision](#vision): Long-term goals and intended impact
-- [Partners](#partners): Organizations involved
+# LeakPro Wiki Table of Contents
 
 ---
 
-### **Getting Started**
-- [Installation](#installation): How to set up LeakPro
-- [Quick Start Guide](#quick-start-guide): First steps after installation
-- [System Requirements](#requirements): Minimum and recommended hardware/software
-- [Configuration](#configuration): Customizing settings before running
+## **1. Introduction**  
+- [Background](#background)  
+- [Vision](#vision)  
+- [Partners](#partners)  
 
 ---
 
-### **Core Features**
-- [Attack Modules](#attack-modules): Overview of implemented privacy attacks
-- [Model Support](#model-support): Compatible ML frameworks and model types
-- [Data Types](#data-types): Supported data modalities (images, tabular, graphs, etc.)
+## **2. Attack Modules Overview**  
+- [Attack Scenarios Overview](#attack-scenarios-overview)  
+- [How LeakPro Implements Attacks](#how-leakpro-implements-attacks)  
 
 ---
 
-### **Use Cases**
-- [Research Applications](#research): How LeakPro supports academic research
-- [Industry Scenarios](#industry): Practical use cases in industry environments
+## **3. Attack Scenarios**  
+
+### **3.1 Membership Inference Attacks**  
+- **Attack Types:**  
+  - [Label-Only Attacks](#label-only-mia)  
+  - [Logit-Based Attacks](#logit-based-mia)  
+
+- **Supported Data Modalities:**  
+  - [Image Data](#image-mia)  
+  - [Text Data](#text-mia)  
+  - [Tabular Data](#tabular-mia)  
+  - [Graph Data](#graph-mia)  
+
+- **Implemented Attacks Reference:**  
+  - [List of Membership Inference Attacks](#implemented-mia)  
 
 ---
 
-### **Technical Documentation**
-- [API Reference](#api-reference): Detailed API documentation
-- [System Architecture](#system-architecture): Technical design overview
-- [Code Structure](#code-structure): Key components and folder organization
-- [How to Extend](#how-to-extend): Adding new attacks and data types
+### **3.2 Data Reconstruction Attacks**  
+- **Attack Types:**  
+  - [Label-Only Attacks](#label-only-dra)  
+  - [Logit-Based Attacks](#logit-based-dra)  
+
+- **Supported Data Modalities:**  
+  - [Image Data](#image-dra)  
+  - [Text Data](#text-dra)  
+  - [Tabular Data](#tabular-dra)  
+  - [Graph Data](#graph-dra)  
+
+- **Implemented Attacks Reference:**  
+  - [List of Data Reconstruction Attacks](#implemented-dra)  
 
 ---
 
-### **Guides & Tutorials**
-- [Examples & Demos](#examples-and-demos): Pre-built examples for common use cases
-- [How-To Guides](#how-to-guides): Step-by-step instructions for specific tasks
+### **3.3 Federated Learning Attacks**  
+- **Attack Types:**  
+  - [Gradient Leakage Attacks](#gradient-leakage-fla)  
+  - [Model Inversion Attacks](#model-inversion-fla)  
+
+- **Supported Data Modalities:**  
+  - [Image Data](#image-fla)  
+  - [Text Data](#text-fla)  
+  - [Tabular Data](#tabular-fla)  
+  - [Graph Data](#graph-fla)  
+
+- **Implemented Attacks Reference:**  
+  - [List of Federated Learning Attacks](#implemented-fla)  
 
 ---
 
-### **Contributing**
-- [Contribution Guidelines](#contributing-guidelines): How to contribute
-- [Issue Reporting](#issue-reporting): How to report bugs and request features
-- [Code of Conduct](#code-of-conduct): Community behavior expectations
+### **3.4 Attacks on Synthetic Data**  
+- **Attack Types:**  
+  - [Membership Inference on Synthetic Data](#mia-sd)  
+  - [Attribute Inference Attacks](#attribute-inference-sd)  
+
+- **Supported Data Modalities:**  
+  - [Image Data](#image-sd)  
+  - [Text Data](#text-sd)  
+  - [Tabular Data](#tabular-sd)  
+  - [Graph Data](#graph-sd)  
+
+- **Implemented Attacks Reference:**  
+  - [List of Attacks on Synthetic Data](#implemented-sd)  
+
+---
+
+## **4. Technical Documentation**  
+- [Installation](#installation)  
+- [Configuration](#configuration)  
+- [API Reference](#api-reference)  
+- [System Architecture](#system-architecture)  
+
+---
+
+## **5. Use Cases & Demos**  
+- [Tutorials](#tutorials)  
+- [Industry Scenarios](#industry-scenarios)  
 
 ---
 
 
-### **Project Details**
-- [Changelog](#changelog): Recent changes and version updates
-- [Roadmap](#roadmap): Planned features and updates
-- [Acknowledgements](#acknowledgements): Special mentions and thanks
-- [Contact](#contact): How to reach the team
----
-
-### **Legal & Licensing**
-- [License](#section-license): Terms of use and legal disclaimers
-- [Data Policy](#section-data-policy): How data is handled and protected
-
----
-
+## **7. Project Details**  
+- [Roadmap](#roadmap)  
+- [Contribution Guidelines](#contribution-guidelines)  
+- [Acknowledgements](#acknowledgements)  
+- [License & Legal](#license-legal)  
