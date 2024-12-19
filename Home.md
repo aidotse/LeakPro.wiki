@@ -16,7 +16,7 @@ Welcome to the LeakPro wiki!
 ## Supported Settings
 
 - [Membership Inference Attacks](#section-mia)
- -[Architecture](#section-mia-architecture)
+- [Architecture](#section-mia-architecture)
 - [Gradient Inversion Attacks](#section-mia)
 - [Synthetic Data](#section-mia)
 
