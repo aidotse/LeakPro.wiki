@@ -21,6 +21,7 @@ LeakPro envisions a world where developers can proactively test their machine le
 ---
 
 ## Partners
+![partners](https://github.com/user-attachments/assets/5742889c-e85f-4cd8-8cef-003244a4668d)
 
 LeakPro is developed through a collaborative effort involving key partners in academia, industry, and research organizations. Current partners include:
 
