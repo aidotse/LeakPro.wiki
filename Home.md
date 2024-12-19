@@ -11,9 +11,9 @@
 
 ---
 
-## **2. Attack Modules Overview**  
-- [Attack Scenarios Overview](attack-modules-overview#attack-scenarios)  
-- [How LeakPro Implements Attacks](attack-modules-overview#how-leakpro-implements-attacks)  
+## **2. Attack Modules**  
+- [Attack Scenarios Overview](attack-modules#attack-scenarios)  
+- [How LeakPro Implements Attacks](attack-modules#how-leakpro-implements-attacks)  
 
 ---
 
