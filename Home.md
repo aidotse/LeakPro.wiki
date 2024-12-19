@@ -30,8 +30,8 @@
   - [Tabular Data](membership-inference-attacks#tabular-mia)  
   - [Graph Data](membership-inference-attacks#graph-mia)  
 
-- **Implemented Attacks Reference:**  
-  - [List of Membership Inference Attacks](membership-inference-attacks#implemented-mia)  
+- **Attacks References:**  
+  - [List of Membership Inference Attacks](membership-inference-attacks#attack-references)  
 
 ---
 
