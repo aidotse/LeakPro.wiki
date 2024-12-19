@@ -22,8 +22,10 @@ This table lists all implemented attacks in LeakPro across different scenarios, 
 
 | **Attack**                    | **Adversary Access**              | **Code Implementation**                                   | **Original Paper**                            |
 |-----------------------------------------|--------------------------------------------|----------------------------------------------------------|------------------------------------------------|
-|  LiRA          | Logit-Based                   | [LeakPro Code](https://github.com/aidotse/LeakPro/blob/main/leakpro/attacks/mia_attacks/lira.py)     | [Carlini et al., _IEEE SP_ (2022)](https://arxiv.org/pdf/2112.03570) |
+|  LiRA          | Logit-Based                   | [LeakPro Code]
+| HSJ           | Label-Based                   | [LeakPro Code](https://github.com/aidotse/LeakPro/blob/main/leakpro/attacks/mia_attacks/HSJ.py)     | [Choquette-Choo et al., in _ICML_ (2021)](https://arxiv.org/abs/2007.14321)   |(https://github.com/aidotse/LeakPro/blob/main/leakpro/attacks/mia_attacks/lira.py)     | [Carlini et al., _IEEE SP_ (2022)](https://arxiv.org/pdf/2112.03570) |
 | TrajectoryMIA           | Logit-Based                   | [LeakPro Code](https://github.com/aidotse/LeakPro/blob/main/leakpro/attacks/mia_attacks/loss_trajectory.py)     | [Liu et al., in _ACM SIGSAC_ (2022)](https://arxiv.org/abs/2208.14933)   |
+| P-Attack           | Loss-Based                   | [LeakPro Code](https://github.com/aidotse/LeakPro/blob/main/leakpro/attacks/mia_attacks/attack_p.py)     | [Ye et al., in _ACM CCS_ (2022)](https://arxiv.org/abs/2111.096792)   |
 | QMIA           | Logit-Based                   | [LeakPro Code](https://github.com/aidotse/LeakPro/blob/main/leakpro/attacks/mia_attacks/qmia.py)     | [Bertran et al., in _NeurIPS_ (2023)](https://arxiv.org/abs/2307.03694)   |
 | RMIA           | Logit-Based                   | [LeakPro Code](https://github.com/aidotse/LeakPro/blob/main/leakpro/attacks/mia_attacks/rmia.py)     | [Zarifzadeh et al., in _ICML_ (2024)](https://arxiv.org/abs/2312.03262)   |
 
@@ -32,5 +34,7 @@ This table lists all implemented attacks in LeakPro across different scenarios, 
 ### How to Use This Table
 - Click on the **Code Implementation** links to explore the corresponding LeakPro modules.
 - Click on the **Original Paper** links to read the foundational research behind each attack.
+
+
 
 
