@@ -19,7 +19,7 @@
 
 ## **3. Attack Scenarios**  
 
-### **3.1 [Membership Inference Attack](#membership-inference-attacks)s**  
+### **3.1 [Membership Inference Attack](#membership-inference-attacks)**  
 - **Attack Types:**  
   - [Label-Only Attacks](#label-only-mia)  
   - [Logit-Based Attacks](#logit-based-mia)  
