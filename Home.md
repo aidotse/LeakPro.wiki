@@ -25,13 +25,13 @@
   - [Logit-Based Attacks](membership-inference-attacks#logit-based-mia)  
 
 - **Supported Data Modalities:**  
-  - [Image Data](#image-mia)  
-  - [Text Data](#text-mia)  
-  - [Tabular Data](#tabular-mia)  
-  - [Graph Data](#graph-mia)  
+  - [Image Data](membership-inference-attacks#image-mia)  
+  - [Text Data](membership-inference-attacks#text-mia)  
+  - [Tabular Data](membership-inference-attacks#tabular-mia)  
+  - [Graph Data](membership-inference-attacks#graph-mia)  
 
 - **Implemented Attacks Reference:**  
-  - [List of Membership Inference Attacks](#implemented-mia)  
+  - [List of Membership Inference Attacks](membership-inference-attacks#implemented-mia)  
 
 ---
 
