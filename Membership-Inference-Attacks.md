@@ -22,7 +22,7 @@ This table lists all implemented attacks in LeakPro across different scenarios, 
 
 | **Attack**                    | **Adversary Access**              | **Code Implementation**                                   | **Original Paper**                            |
 |-----------------------------------------|--------------------------------------------|----------------------------------------------------------|------------------------------------------------|
-| HSJ           | Label-Based                   | [LeakPro Code](https://github.com/aidotse/LeakPro/blob/main/leakpro/attacks/mia_attacks/HSJ.py)     | [Choquette-Choo et al., in _ICML_ (2021)](https://arxiv.org/abs/2007.14321)  
+| HSJ           | Label-Based                   | [LeakPro Code](https://github.com/aidotse/LeakPro/blob/main/leakpro/attacks/mia_attacks/HSJ.py)     | [Choquette-Choo et al., in _ICML_ (2021)](https://arxiv.org/abs/2007.14321)  |
 |  LiRA          | Logit-Based                   | [LeakPro Code]
  |(https://github.com/aidotse/LeakPro/blob/main/leakpro/attacks/mia_attacks/lira.py)     | [Carlini et al., _IEEE SP_ (2022)](https://arxiv.org/pdf/2112.03570) |
 | TrajectoryMIA           | Logit-Based                   | [LeakPro Code](https://github.com/aidotse/LeakPro/blob/main/leakpro/attacks/mia_attacks/loss_trajectory.py)     | [Liu et al., in _ACM SIGSAC_ (2022)](https://arxiv.org/abs/2208.14933)   |
