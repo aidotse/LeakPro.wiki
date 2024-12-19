@@ -23,6 +23,7 @@ This table lists all implemented attacks in LeakPro across different scenarios, 
 | **Attack**                    | **Implemented Attack Types**              | **Code Implementation**                                   | **Original Paper**                            |
 |-----------------------------------------|--------------------------------------------|----------------------------------------------------------|------------------------------------------------|
 |  LiRA          | Logit-Based                   | [LeakPro Code: LiRA](https://github.com/aidotse/LeakPro/blob/main/leakpro/attacks/mia_attacks/lira.py)     | [Carlini et al., _IEEE SP_ (2022)](https://arxiv.org/pdf/2112.03570) |
+| QMIA           | Logit-Based                   | [LeakPro Code: QMIA](https://github.com/aidotse/LeakPro/blob/main/leakpro/attacks/mia_attacks/qmia.py)     | [Bertran et al., in _NeurIPS_ (2023)](https://arxiv.org/abs/2307.03694)   |
 | RMIA           | Logit-Based                   | [LeakPro Code: RMIA](https://github.com/aidotse/LeakPro/blob/main/leakpro/attacks/mia_attacks/rmia.py)     | [Zarifzadeh et al., in _ICML_ (2024)](https://arxiv.org/abs/2312.03262)   |
 
 ---
@@ -30,4 +31,5 @@ This table lists all implemented attacks in LeakPro across different scenarios, 
 ### How to Use This Table
 - Click on the **Code Implementation** links to explore the corresponding LeakPro modules.
 - Click on the **Original Paper** links to read the foundational research behind each attack.
+
 
