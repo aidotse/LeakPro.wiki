@@ -13,20 +13,23 @@ Welcome to the LeakPro wiki!
 - [Contributing](#section-contributing): Guidelines for contributing to the project
 - [License](#section-license): Information about the project's licensing
 
-
 ## Supported Settings
 
 - [Membership Inference Attacks](#section-mia)
+ -[Architecture](#section-mia-architecture)
 - [Gradient Inversion Attacks](#section-mia)
-- [Membership Inference Attacks](#section-mia)
+- [Synthetic Data](#section-mia)
 
-## End Users
+## For: End Users
+- [Toy Examples](#section-1)
 
-- [Section 1](#section-1)
+- [Real-World Usecases](#section-2)
 
-- [Section 2](#section-2)
+## For: Developers
 
-
-
-
-- [Section 3](#section-3)
+- [API Documentation](#section-api)
+- [Architecture Overview](#section-api)
+- [API Documentation](#section-api)
+[API Documentation](https://github.com/aidotse/LeakPro/wiki/Home/_edit#section-api-docs): Comprehensive API details for integration
+[Architecture Overview](https://github.com/aidotse/LeakPro/wiki/Home/_edit#section-architecture): System design and technical stack
+[How to Extend LeakPro](https://github.com/aidotse/LeakPro/wiki/Home/_edit#section-extend): Adding new functionalities and attack methods
