@@ -14,9 +14,7 @@ LeakPro supports a wide range of attack scenarios targeting different privacy vu
 - **Tabular Data:** Structured datasets like financial or healthcare records.
 - **Graph Data:** Graph neural networks used in social network analysis.
 
-### Implemented Attacks Reference
-# Implemented Attacks References
-# Implemented Attacks References
+### Implemented Attacks
 
 This table lists all implemented attacks in LeakPro across different scenarios, linking directly to the code implementation and original research papers.
 
