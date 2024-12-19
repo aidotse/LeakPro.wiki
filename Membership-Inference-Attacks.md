@@ -15,5 +15,21 @@ LeakPro supports a wide range of attack scenarios targeting different privacy vu
 - **Graph Data:** Graph neural networks used in social network analysis.
 
 ### Implemented Attacks Reference
-- [[List of Membership Inference Attacks](https://chatgpt.com/c/67643f09-c268-8000-95c4-f03d3dbc51ca#implemented-mia)](#implemented-mia)
+# Implemented Attacks References
+# Implemented Attacks References
+
+This table lists all implemented attacks in LeakPro across different scenarios, linking directly to the code implementation and original research papers.
+
+| **Attack Scenario**                    | **Implemented Attack Types**              | **Code Implementation**                                   | **Original Paper**                            |
+|-----------------------------------------|--------------------------------------------|----------------------------------------------------------|------------------------------------------------|
+| Membership Inference Attacks           | Label-Only, Logit-Based                   | [LeakPro Code: MIA](https://github.com/leakpro/mia)     | [Shokri et al. (2017)](https://doi.org/10.1109/SP.2017.49) |
+| Data Reconstruction Attacks            | Label-Only, Logit-Based                   | [LeakPro Code: DRA](https://github.com/leakpro/dra)     | [Fredrikson et al. (2015)](https://doi.org/10.1145/2810103.2813677)   |
+| Federated Learning Attacks             | Gradient Leakage, Model Inversion        | [LeakPro Code: FLA](https://github.com/leakpro/fla)     | [Geiping et al. (2020)](https://arxiv.org/abs/2003.14053)     |
+| Attacks on Synthetic Data              | Membership Inference, Attribute Inference| [LeakPro Code: SD](https://github.com/leakpro/sd)       | [Yoon et al. (2019)](https://doi.org/10.1145/3292500.3330734)       |
+
+---
+
+### How to Use This Table
+- Click on the **Code Implementation** links to explore the corresponding LeakPro modules.
+- Click on the **Original Paper** links to read the foundational research behind each attack.
 
