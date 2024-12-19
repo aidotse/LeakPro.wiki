@@ -23,6 +23,7 @@ This table lists all implemented attacks in LeakPro across different scenarios, 
 | **Attack**                    | **Adversary Access**              | **Code Implementation**                                   | **Original Paper**                            |
 |-----------------------------------------|--------------------------------------------|----------------------------------------------------------|------------------------------------------------|
 |  LiRA          | Logit-Based                   | [LeakPro Code](https://github.com/aidotse/LeakPro/blob/main/leakpro/attacks/mia_attacks/lira.py)     | [Carlini et al., _IEEE SP_ (2022)](https://arxiv.org/pdf/2112.03570) |
+| TrajectoryMIA           | Logit-Based                   | [LeakPro Code](https://github.com/aidotse/LeakPro/blob/main/leakpro/attacks/mia_attacks/loss_trajectory.py)     | [Liu et al., in _ACM SIGSAC_ (2022)](https://arxiv.org/abs/2208.14933)   |
 | QMIA           | Logit-Based                   | [LeakPro Code](https://github.com/aidotse/LeakPro/blob/main/leakpro/attacks/mia_attacks/qmia.py)     | [Bertran et al., in _NeurIPS_ (2023)](https://arxiv.org/abs/2307.03694)   |
 | RMIA           | Logit-Based                   | [LeakPro Code](https://github.com/aidotse/LeakPro/blob/main/leakpro/attacks/mia_attacks/rmia.py)     | [Zarifzadeh et al., in _ICML_ (2024)](https://arxiv.org/abs/2312.03262)   |
 
@@ -32,4 +33,4 @@ This table lists all implemented attacks in LeakPro across different scenarios, 
 - Click on the **Code Implementation** links to explore the corresponding LeakPro modules.
 - Click on the **Original Paper** links to read the foundational research behind each attack.
 
-| TrajectoryMIA           | Logit-Based                   | [LeakPro Code](https://github.com/aidotse/LeakPro/blob/main/leakpro/attacks/mia_attacks/loss_trajectory.py)     | [Liu et al., in _ACM SIGSAC_ (2022)](https://arxiv.org/abs/2208.14933)   |
+
