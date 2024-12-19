@@ -1,5 +1,3 @@
-# Attack Modules Overview
-
 LeakPro is designed to simulate various privacy attacks on machine learning models, providing insights into potential vulnerabilities. This section outlines the core attack scenarios implemented in LeakPro, their underlying mechanisms, and how they help evaluate model privacy risks.
 
 ---
