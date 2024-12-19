@@ -6,8 +6,8 @@
 
 ## **1. Introduction**  
 - [Background](introduction#background)  
-- [Vision](#vision)  
-- [Partners](#partners)  
+- [Vision](introduction#vision)  
+- [Partners](introduction#partners)  
 
 ---
 
