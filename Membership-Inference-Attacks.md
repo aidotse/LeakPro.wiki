@@ -28,7 +28,7 @@ This table lists all implemented attacks in LeakPro across different scenarios, 
 | P-Attack           | Loss-Based                   | [LeakPro Code](https://github.com/aidotse/LeakPro/blob/main/leakpro/attacks/mia_attacks/attack_p.py)     | [Ye et al., in _ACM CCS_ (2022)](https://arxiv.org/abs/2111.096792)   |
 | QMIA           | Logit-Based                   | [LeakPro Code](https://github.com/aidotse/LeakPro/blob/main/leakpro/attacks/mia_attacks/qmia.py)     | [Bertran et al., in _NeurIPS_ (2023)](https://arxiv.org/abs/2307.03694)   |
 | RMIA           | Logit-Based                   | [LeakPro Code](https://github.com/aidotse/LeakPro/blob/main/leakpro/attacks/mia_attacks/rmia.py)     | [Zarifzadeh et al., in _ICML_ (2024)](https://arxiv.org/abs/2312.03262)   |
-| YOQO           | Logit-Based                   | [LeakPro Code](https://github.com/aidotse/LeakPro/blob/main/leakpro/attacks/mia_attacks/yoqo.py)     | [Wu et al., in _ICLR_ (2024)](https://openreview.net/pdf?id=7WsivwyHrS2)   |
+| YOQO           | Label-Based                   | [LeakPro Code](https://github.com/aidotse/LeakPro/blob/main/leakpro/attacks/mia_attacks/yoqo.py)     | [Wu et al., in _ICLR_ (2024)](https://openreview.net/pdf?id=7WsivwyHrS2)   |
 
 ---
 
