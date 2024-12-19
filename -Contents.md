@@ -1,1 +1,0 @@
-This is the LeakPro Wiki outlining the usage of LeakPro and its inner workings.
