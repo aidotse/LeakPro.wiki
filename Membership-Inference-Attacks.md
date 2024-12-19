@@ -23,7 +23,7 @@ This table lists all implemented attacks in LeakPro across different scenarios, 
 | **Attack Scenario**                    | **Implemented Attack Types**              | **Code Implementation**                                   | **Original Paper**                            |
 |-----------------------------------------|--------------------------------------------|----------------------------------------------------------|------------------------------------------------|
 | Membership Inference Attacks           | Label-Only, Logit-Based                   | [LeakPro Code: MIA](https://github.com/leakpro/mia)     | [Shokri et al. (2017)](https://doi.org/10.1109/SP.2017.49) |
-| RMIA           | Logit-Based                   | [LeakPro Code: RMIA](https://github.com/aidotse/LeakPro/blob/main/leakpro/attacks/mia_attacks/rmia.py)     | [Zarifzadeh et al. ICML (2024)](https://proceedings.mlr.press/v235/zarifzadeh24a.html)   |
+| RMIA           | Logit-Based                   | [LeakPro Code: RMIA](https://github.com/aidotse/LeakPro/blob/main/leakpro/attacks/mia_attacks/rmia.py)     | [Zarifzadeh et al., in _ICML_ (2024)](https://proceedings.mlr.press/v235/zarifzadeh24a.html)   |
 | Federated Learning Attacks             | Gradient Leakage, Model Inversion        | [LeakPro Code: FLA](https://github.com/leakpro/fla)     | [Geiping et al. (2020)](https://arxiv.org/abs/2003.14053)     |
 | Attacks on Synthetic Data              | Membership Inference, Attribute Inference| [LeakPro Code: SD](https://github.com/leakpro/sd)       | [Yoon et al. (2019)](https://doi.org/10.1145/3292500.3330734)       |
 
