@@ -1,4 +1,5 @@
 Welcome to the LeakPro wiki!
+<img width="244" alt="leakpro_logo" src="https://github.com/user-attachments/assets/c545c86c-366f-4eb9-b8a9-346ae803c79b" />
 
 # Contents
 
