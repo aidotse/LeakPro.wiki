@@ -70,6 +70,9 @@ This table lists all implemented attacks in LeakPro across different scenarios, 
 - Click on the **Code Implementation** links to explore the corresponding LeakPro modules.
 - Click on the **Original Paper** links to read the foundational research behind each attack.
 
+### How to Run MIA Attacks in LeakPro
+Read [text](url) on how to run mentioned attacks in leakPro.
+
 
 
 
