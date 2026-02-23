@@ -54,15 +54,21 @@ Once the results have been generated and stored, the auditing process is conside
 
 This table lists all implemented attacks in LeakPro across different scenarios, linking directly to the code implementation and original research papers.
 
-| **Attack**                    | **Adversary Access**              | **Code Implementation**                                   | **Original Paper**                            |
-|-----------------------------------------|--------------------------------------------|----------------------------------------------------------|------------------------------------------------|
-|HSJ           | Label-Based                   | [LeakPro Code](https://github.com/aidotse/LeakPro/blob/main/leakpro/attacks/mia_attacks/HSJ.py)     | [Choquette-Choo et al., in _ICML_ (2021)](https://arxiv.org/abs/2007.14321)  |
-| LiRA           | Logit-Based                   | [LeakPro Code](https://github.com/aidotse/LeakPro/blob/main/leakpro/attacks/mia_attacks/lira.py)     | [Carlini et al., _IEEE SP_ (2022)](https://arxiv.org/pdf/2112.03570)  |
-| TrajectoryMIA           | Logit-Based          | [LeakPro Code](https://github.com/aidotse/LeakPro/blob/main/leakpro/attacks/mia_attacks/loss_trajectory.py)     | [Liu et al., in _ACM SIGSAC_ (2022)](https://arxiv.org/abs/2208.14933)   |
-| P-Attack           | Loss-Based                   | [LeakPro Code](https://github.com/aidotse/LeakPro/blob/main/leakpro/attacks/mia_attacks/attack_p.py)     | [Ye et al., in _ACM CCS_ (2022)](https://arxiv.org/abs/2111.096792)   |
-| QMIA           | Logit-Based                   | [LeakPro Code](https://github.com/aidotse/LeakPro/blob/main/leakpro/attacks/mia_attacks/qmia.py)     | [Bertran et al., in _NeurIPS_ (2023)](https://arxiv.org/abs/2307.03694)   |
-| RMIA           | Logit-Based                   | [LeakPro Code](https://github.com/aidotse/LeakPro/blob/main/leakpro/attacks/mia_attacks/rmia.py)     | [Zarifzadeh et al., in _ICML_ (2024)](https://arxiv.org/abs/2312.03262)   |
-| YOQO           | Label-Based                   | [LeakPro Code](https://github.com/aidotse/LeakPro/blob/main/leakpro/attacks/mia_attacks/yoqo.py)     | [Wu et al., in _ICLR_ (2024)](https://openreview.net/pdf?id=7WsivwyHrS2)   |
+| **Attack**          | **Adversary Access** | **Code Implementation** | **Original Paper** |
+|---------------------|----------------------|-------------------------|-------------------|
+| HSJ                 | Label-Based          | [LeakPro Code](https://github.com/aidotse/LeakPro/blob/main/leakpro/attacks/mia_attacks/HSJ.py) | [Choquette-Choo et al., in _ICML_ (2021)](https://arxiv.org/abs/2007.14321) |
+| LiRA                | Logit-Based          | [LeakPro Code](https://github.com/aidotse/LeakPro/blob/main/leakpro/attacks/mia_attacks/lira.py) | [Carlini et al., _IEEE SP_ (2022)](https://arxiv.org/pdf/2112.03570) |
+| Multi-Signal LiRA   | Logit-Based          | [LeakPro Code](https://github.com/aidotse/LeakPro/blob/main/leakpro/attacks/mia_attacks/multi_signal_lira.py) | [Carlini et al., _IEEE SP_ (2022)](https://arxiv.org/pdf/2112.03570) |
+| TrajectoryMIA       | Logit-Based          | [LeakPro Code](https://github.com/aidotse/LeakPro/blob/main/leakpro/attacks/mia_attacks/loss_trajectory.py) | [Liu et al., in _ACM SIGSAC_ (2022)](https://arxiv.org/abs/2208.14933) |
+| P-Attack            | Loss-Based           | [LeakPro Code](https://github.com/aidotse/LeakPro/blob/main/leakpro/attacks/mia_attacks/attack_p.py) | [Ye et al., in _ACM CCS_ (2022)](https://arxiv.org/abs/2111.09679) |
+| QMIA                | Logit-Based          | [LeakPro Code](https://github.com/aidotse/LeakPro/blob/main/leakpro/attacks/mia_attacks/qmia.py) | [Bertran et al., in _NeurIPS_ (2023)](https://arxiv.org/abs/2307.03694) |
+| BASE                | Logit-Based          | [LeakPro Code](https://github.com/aidotse/LeakPro/blob/main/leakpro/attacks/mia_attacks/base.py) | [Lassila et al., in _NeurIPS_ (2025)](https://openreview.net/forum?id=QLQqMndNoL) |
+| RMIA                | Logit-Based          | [LeakPro Code](https://github.com/aidotse/LeakPro/blob/main/leakpro/attacks/mia_attacks/rmia.py) | [Zarifzadeh et al., in _ICML_ (2024)](https://arxiv.org/abs/2312.03262) |
+| RaMIA               | Logit-Based          | [LeakPro Code](https://github.com/aidotse/LeakPro/blob/main/leakpro/attacks/mia_attacks/ramia.py) | [Tao & Shokri, arXiv (2024)](https://arxiv.org/abs/2408.05131) |
+| YOQO                | Label-Based          | [LeakPro Code](https://github.com/aidotse/LeakPro/blob/main/leakpro/attacks/mia_attacks/yoqo.py) | [Wu et al., in _ICLR_ (2024)](https://openreview.net/pdf?id=7WsivwyHrS2) |
+| DTS                 | Logit-Based          | [LeakPro Code](https://github.com/aidotse/LeakPro/blob/main/leakpro/attacks/mia_attacks/dts.py) | [Koren et al., in _ACML_ (2024)](https://arxiv.org/abs/2407.02870) |
+| OSLO                | Label-Based          | [LeakPro Code](https://github.com/aidotse/LeakPro/blob/main/leakpro/attacks/mia_attacks/oslo.py) | [Peng et al., in _NeurIPS_ (2024)](https://arxiv.org/abs/2405.16978) |
+
 
 ---
 
