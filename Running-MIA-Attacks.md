@@ -312,6 +312,34 @@ with a small MIA classifier.
 
 ---
 
+### `seqmia`
+
+Sequential-Metric Based Membership Inference Attack. Trains a student and target distillation model and records the loss
+trajectory across training epochs as the membership signal, then classifies with a LSTM MIA classifier.
+
+> **Note:** requires the sum of f_train and f_test to be <1.0 `train_config.yaml`.
+
+| Parameter                    | Type  | Default | Notes |
+|------------------------------|-------|---------|-------|
+| `distillation_data_fraction` | float | 0.5     | Fraction of auxiliary data used for distillation. |
+| `train_mia_batch_size`       | int   | 64      | Batch size for training the MIA classifier. |
+| `number_of_traj`             | int   | 1       | Number of loss trajectories to record. |
+| `mia_classifier_epochs`      | int   | 100     | Training epochs for the MIA classifier. |
+| `mia_classifier_lr`          | float | 0.0001  | Learning rate for training the MIA classifier. |
+| `mia_classifier_momentum`    | float | 0.9     | Momentum for training the MIA classifier. |
+| `mia_classifier_weight_decay`| float | 0.0     | Weight decay for training the MIA classifier. |
+| `attention_model`            | bool  | True    | Whether to use an LSTM with or without attention. |
+| `label_only`                 | bool  | False   | Use only labels (not logits) as the signal. |
+| `temperature`                | float | 2.0     | Softmax temperature applied to logits. |
+
+```yaml
+- attack: seqmia
+  number_of_traj: 50
+  mia_classifier_epochs: 1000
+```
+
+---
+
 ### `dts`
 
 Decision Tree Shadow (DTS). Trains many shadow models and feeds their per-sample
