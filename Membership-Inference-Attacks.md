@@ -79,6 +79,16 @@ This table lists all implemented attacks in LeakPro across different scenarios, 
 ### How to Run MIA Attacks in LeakPro
 Read [here](https://github.com/aidotse/LeakPro/wiki/Running-MIA-Attacks) on how to run mentioned attacks in leakPro.
 
+## Attributions
 
-
-
+### Images
+* [Loop icons created by Pixel perfect - Flaticon](https://www.flaticon.com/free-icons/loop)
+* [Setting icons created by Freepik - Flaticon](https://www.flaticon.com/free-icons/setting)
+* [Neural network icons created by Freepik - Flaticon](https://www.flaticon.com/free-icons/neural-network)
+* [Code icons created by Freepik - Flaticon](https://www.flaticon.com/free-icons/code)
+* [Toolbox icons created by Freepik - Flaticon](https://www.flaticon.com/free-icons/toolbox)
+* [Hammer icons created by Freepik - Flaticon](https://www.flaticon.com/free-icons/hammer)
+* [Bar chart icons created by Freepik - Flaticon](https://www.flaticon.com/free-icons/bar-chart)
+* [Funnel icons created by Freepik - Flaticon](https://www.flaticon.com/free-icons/funnel)
+* [Pdf icons created by Freepik - Flaticon](https://www.flaticon.com/free-icons/pdf)
+* [Tick icons created by Freepik - Flaticon](https://www.flaticon.com/free-icons/tick)
